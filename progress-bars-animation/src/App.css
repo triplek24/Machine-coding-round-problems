@@ -1,0 +1,20 @@
+.main-container{
+
+  text-align: center;
+  padding: 50px;
+}
+.progress-main-container{
+  width: 500px;
+}
+.progress-bar{
+border-radius: 10px;
+overflow: hidden;
+border: 1px solid black;
+margin-top: 10px;
+}
+.inner{
+text-align: right;
+  background-color: green;
+transition: 0.5s ease-in;
+  padding: 2px;
+}
